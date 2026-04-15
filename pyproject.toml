@@ -1,0 +1,18 @@
+[project]
+name = "timeweaver"
+version = "0.1.0"
+description = "Normalize forensic CSV and JSON exports into one clean timeline."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "TimeWeaver contributors" }
+]
+license = "MIT"
+keywords = ["forensics", "incident-response", "timeline", "dfir", "cybersecurity"]
+
+[project.scripts]
+timeweaver = "timeweaver.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
